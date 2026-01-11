@@ -1,0 +1,22 @@
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.stat-card h4 {
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.stat-card p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+.stat-card.warning p {
+  color: #dc2626;
+}

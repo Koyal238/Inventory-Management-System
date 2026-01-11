@@ -1,0 +1,14 @@
+.report-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.report-row {
+  padding: 6px 0;
+  border-bottom: 1px dashed #ddd;
+}
+.report-row:last-child {
+  border-bottom: none;
+}
